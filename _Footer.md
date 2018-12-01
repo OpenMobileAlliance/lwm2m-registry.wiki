@@ -1,3 +1,5 @@
+**[[LwM2M Registry | Home]]**
+
 [[[images/Rss-icon.png| alt="RSS"]]](https://openmobilealliance.org/feed/)
 [[[images/LinkedIn-icon.png|alt="LinkedIn"]]](https://www.linkedin.com/company/open-mobile-alliance?trk=tyah)
 [[[images/Facebook-icon.png| alt="FaceBook"]]](https://www.facebook.com/OpenMobileAlliance)
