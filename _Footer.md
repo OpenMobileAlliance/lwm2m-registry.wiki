@@ -9,4 +9,4 @@ https://icons8.com/icon/13912/facebook
 [[images/Twitter-icon.png | alt="Twitter"]](https://twitter.com/OMASpecWorks)
 [[images/Youtube-icon.png | alt="YouTube"]](https://www.youtube.com/c/OMASpecWorks)
 
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
+[[https://github.com/jpradocueva/repository/blob/master/img/octocat.png | alt=octocat]]
