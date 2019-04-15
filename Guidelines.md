@@ -1,46 +1,46 @@
 This page explains how to construct and register a LwM2M Object/Resource.
 
-#LwM2M Objects#
-##Name##
+# LwM2M Objects #
+## Name ##
 
-##Description##
+## Description ##
 
-##LwM2M Resources##
+## LwM2M Resources ##
 
-##Object Definition##
+## Object Definition ##
 
-###Operations###
+### Operations ###
 
-###Name###
+### Name ###
 
-###Object ID###
+### Object ID ###
 
-###ObjectVersion###
+### ObjectVersion ###
 
-####LWM2MVersion###
+#### LWM2MVersion ###
 
-###Object URN###
+### Object URN ###
 
-###Instances###
+### Instances ###
 
-###Mandatory###
+### Mandatory ###
 
 
-#Resource Definition#
+# Resource Definition #
 
-##Editing Operations##
+## Editing Operations ##
 
-##Resource ID##
+## Resource ID ##
 
-##Resource Operations##
+## Resource Operations ##
 
-##Resource Instances##
+## Resource Instances ##
 
-##Resource Mandatory##
+## Resource Mandatory ##
 
-##Resource Type##
+## Resource Type ##
 
-##Resource Range or Enumeration##
+## Resource Range or Enumeration ##
 
 
 
