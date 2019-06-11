@@ -32,6 +32,8 @@ This page explains how to construct and register a LwM2M Object/Resource.
 
 ## Resource ID
 
+## Resource Name
+
 ## Resource Operations
 
 ## Resource Instances
@@ -41,6 +43,10 @@ This page explains how to construct and register a LwM2M Object/Resource.
 ## Resource Type
 
 ## Resource Range or Enumeration
+
+## Resource Units
+
+## Resource Description
 
 
 
