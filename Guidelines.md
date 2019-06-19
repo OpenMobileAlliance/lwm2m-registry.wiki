@@ -63,8 +63,8 @@ This page explains how to construct and register a LwM2M Object/Resource.
      indicates different ranges and stakeholders as described in `Object ID`
 
  * `version` indicates the `ObjectVersion`, e.g.:
-  * `1.0` can be omitted, e.g. `urn:oma:lwm2m:x:10241`
-  * `1.1` must be included, e.g.: `urn:oma:lwm2m:x:10241:1.1`
+   * `1.0` can be omitted, e.g. `urn:oma:lwm2m:x:10241`
+   * `1.1` must be included, e.g.: `urn:oma:lwm2m:x:10241:1.1`
  
 ### `Instances`
  * Two possible values:
