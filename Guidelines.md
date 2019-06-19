@@ -141,7 +141,7 @@ This page explains how to construct and register a LwM2M Object/Resource.
 
 ## `Resource Units`
  * The `Units` defined in OMA LwM2M Objects are defined by [SenML - Sensor Measurement Lists](https://www.iana.org/assignments/senml/senml.xhtml).
- * Two `Units` values have been added to this list:
+ * In addition to [SenML](https://www.iana.org/assignments/senml/senml.xhtml `Units` two extra values have been added to this list:
   * `TBD` - *To Be Defined*
     * This is used when you cannot find the correct `Unit` symbol in the drop-menu list.
     * You can communicate with IPSO WG - via [GitHub Issues]() - your suggestion of what `Unit` value should be used.  IPSO WG will decide if a new value will be sent to [SenML](https://www.iana.org/assignments/senml/senml.xhtml) IANA registry.
