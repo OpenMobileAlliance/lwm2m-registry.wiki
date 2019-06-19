@@ -62,9 +62,9 @@ This page explains how to construct and register a LwM2M Object/Resource.
 
      indicates different ranges and stakeholders as described in `Object ID`
 
- * `version` indicates the `ObjectVersion`, e.g.:
-   * `1.0` can be omitted, e.g. `urn:oma:lwm2m:x:10241`
-   * `1.1` must be included, e.g.: `urn:oma:lwm2m:x:10241:1.1`
+ * `version` indicates the `ObjectVersion`:
+   * for `1.0` it can be omitted,e.g.: `urn:oma:lwm2m:x:10241`
+   * for any other version, e.g.`1.1` it must be included: `urn:oma:lwm2m:x:10241:1.1`
  
 ### `Instances`
  * Two possible values:
@@ -76,12 +76,13 @@ This page explains how to construct and register a LwM2M Object/Resource.
 
 ### `Mandatory`
  * `Optional` 
-  * It is the default value. `Mandatory` is restricted to some Objects defined by OMA DMSE Working Group.
+  * It is the default value. 
+ * `Mandatory` value is restricted to some Objects defined by **OMA DMSE Working Group**.
 
 # Resource Definition
 
 ## Editing Operations
- * These are operations related to the LwM2M Editor Tool:
+ * These are operations related to the [LwM2M Editor](https://devtoolkit.openmobilealliance.org/OEditor/):
   * `Edit`
   * `Save`
   * `Move` (only available under Resources Definitions)
@@ -90,12 +91,12 @@ This page explains how to construct and register a LwM2M Object/Resource.
  * There are two type of Resources ID's:
    * `Common`
      * It doesn't need to be register with [OMNA LwM2M Registry](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html).
-     * This range is: `0 - 2047`
+     * Range: `0 - 2047`
      * The Resource must be unique within the Object.
-   >Please ensure that the range is sort out in ascending value, e.g.: `0`, `1`, `2`, etc.
+   >Please ensure that the range is sort out in ascending order, e.g.: `0`, `1`, `2`, etc.
 
    * `Reusable`
-     * This range is: `2048 - 26240`.
+     * Range: `2048 - 26240`.
      * It MUST be registered with [OMNA LwM2M Registry](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html).
      * You can use the [LwM2M Editor](https://devtoolkit.openmobilealliance.org/OEditor/) for this registration.
  >Please note that Reusable Resources are selected by entry the number of the Reusable Resource in the Editor.
