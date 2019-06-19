@@ -117,17 +117,24 @@ This page explains how to construct and register a LwM2M Object/Resource.
  * If the Resource is composed by more than one name, then please capitalize and separate each word.
 
 ## `Resource Operations`
- * The tool restricts the possible values.
+ * The [LwM2M Editor](https://devtoolkit.openmobilealliance.org/OEditor/) restricts the possible values.
  >Please note that if you select the option `E`-`Execute` then, the `Type` **must** be empty.
 
 ## `Resource Instances`
- * The tool provides two possible options:
+ * The [LwM2M Editor](https://devtoolkit.openmobilealliance.org/OEditor/) provides two possible options:
    * `Multiple`
    * `Single`
 
 ## `Resource Mandatory`
+ * This element has two possible values:
+   * `Mandatory`
+     * It implies that the `Resource` **must** be present as soon as the Object is instantiated.
+
+   * `Optional`
+     * It indicates that this `Resource` in that particular Objects is **optional**.
 
 ## `Resource Type`
+  * The [LwM2M Technical Specifications](http://www.openmobilealliance.org/release/LightweightM2M/) define several  `Type`'s.
 
 ## `Resource Range or Enumeration`
  * Ranges are expressed with two dots, e.g.: '0..250'.
