@@ -1,5 +1,5 @@
 ## Reference
-  * [Guidelines | Guidelines]
+  * [[Guidelines | Guidelines]]
   * [Introduction to LwM2M](https://wiki.openmobilealliance.org/display/TOOL/Introduction+to+LightweightM2M)
   * [LwM2M Editor | Registration Tool](http://devtoolkit.openmobilealliance.org/OEditor/Legal?back=default.aspx)
   * [Guidelines for Creating and Registering Objects/Reusable Resorcues](http://www.openmobilealliance.org/documents/whitepapers/OMA-ORG-Guidelines_Creation_Registration_LwM2M_Objects_Resources-V1_0_1-20190115-A.pdf)
