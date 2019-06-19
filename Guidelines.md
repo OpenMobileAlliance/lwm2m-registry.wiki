@@ -49,19 +49,20 @@ This page explains how to construct and register a LwM2M Object/Resource.
 
 ### `LWM2MVersion`
  * The value of this element indicates the version of the **LwM2M protocol**.
- >Please ensure that this value matches the schema defined in ```xsi:noNamespaceSchemaLocation```.
+ >Please ensure that this value matches the schema defined in the attribute, e.g.: ```xsi:noNamespaceSchemaLocation="http://.../LWM2M-v1_1"```.
  >
- >OMA may update the schema, e.g.: ```LWM2M.xsd```, ```LWM2M-v1_1.xsd```, or new ones in the future.
+ >OMA may introduce new schemas, e.g.: ```LWM2M.xsd```, ```LWM2M-v1_1.xsd```, in the future.
 
 ### `Object URN`
- * The composition of this element is: ```urn:oma:lwm2m:oma|ext|x<ObjectID>:<version>```
+ * The composition of this element is: ```urn:oma:lwm2m:<oma|ext|x>:<ObjectID>:<version>```
   * The category: 
    * `oma`, 
    * `ext`, 
    * `x` 
-indicates different ranges and different stakeholders as described in `Object ID`
 
- * `version` indicates the Object Version:
+indicates different ranges and stakeholders as described in `Object ID`
+
+ * `version` indicates the `ObjectVersion`, e.g.:
   * `1.0` can be omitted, e.g. `urn:oma:lwm2m:x:10241`
   * `1.1` must be included, e.g.: `urn:oma:lwm2m:x:10241:1.1`
  
