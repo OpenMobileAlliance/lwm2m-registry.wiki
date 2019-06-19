@@ -14,11 +14,10 @@ This page explains how to construct and register a LwM2M Object/Resource.
 
 ## `Object Definition`
 
-### Operations
+###  Editing Operations
 * These are operations related to the LwM2M Editor Tool:
   * `Edit`
   * `Save`
-  * `Move` (only available under Resources Definitions)
 
 ### `Name`
  * Name of the Object.
@@ -28,14 +27,14 @@ This page explains how to construct and register a LwM2M Object/Resource.
 
 ### `ObjectID`
  * `Range 0 - 1023`
-  * Reserved for Objects defined by OMA Working Groups.
+   * Reserved for Objects defined by OMA Working Groups.
 
  #### Available to the public:
  * `Range 2048 - 10240`
-  * Dedicated to 3rd party Standards Organizations or Alliances.
+   * Dedicated to 3rd party Standards Organizations or Alliances.
 
  * `Range 10241 - 26240`
-  * Dedicated to private companies or individuals.
+   * Dedicated to private companies or individuals.
 
  >Note:
  >Object ID is formally allocated by OMA staff. 
@@ -80,22 +79,65 @@ indicates different ranges and different stakeholders as described in `Object ID
 # Resource Definition
 
 ## Editing Operations
+ * These are operations related to the LwM2M Editor Tool:
+  * `Edit`
+  * `Save`
+  * `Move` (only available under Resources Definitions)
 
-## Resource ID
+## `Resource ID`
+ * There are two type of Resources ID's:
+   * `Common`
+     * It doesn't need to be register with [OMNA LwM2M Registry](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html).
+     * This range is: `0 - 2047`
+     * The Resource must be unique within the Object.
+   >Please ensure that the range is sort out in ascending value, e.g.: `0`, `1`, `2`, etc.
 
-## Resource Name
+   * `Reusable`
+     * This range is: `2048 - 26240`.
+     * It MUST be registered with [OMNA LwM2M Registry](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html).
+     * You can use the [LwM2M Editor](https://devtoolkit.openmobilealliance.org/OEditor/) for this registration.
+ >Please note that Reusable Resources are selected by entry the number of the Reusable Resource in the Editor.
+ >The tool populates, directly, the values for the Reusable Resource from the OMNA LwM2M Registry. 
+ >According to the Technical Specifications. 
+ >The following elements in a Reusable Resource cannot be modified:
+ >  - `Name`, 
+ >  - `ResourceID`,
+ >  - `Operations`,
+ >  - `Type`,
+ >  - `Range or Enumeration`,
+ >  - `Units`, and
+ >  - `Description`
+ >
+ >If you need to customize the Reusable Resource `Description`, then use `Edit Additional Definition` button at the end of the table.
 
-## Resource Operations
+## `Resource Name`
+ * If the Resource is composed by more than one name, then please capitalize and separate each word.
 
-## Resource Instances
+## `Resource Operations`
+ * The tool restricts the possible values.
+ >Please note that if you select the option `E`-`Execute` then, the `Type` **must** be empty.
 
-## Resource Mandatory
+## `Resource Instances`
+ * The tool provides two possible options:
+   * `Multiple`
+   * `Single`
+
+## `Resource Mandatory`
 
 ## Resource Type
 
 ## Resource Range or Enumeration
+ * Ranges are expressed with two dots, e.g.: '0..250'.
 
 ## Resource Units
+ * The `Units` defined in OMA LwM2M Objects are defined by [SenML - Sensor Measurement Lists](https://www.iana.org/assignments/senml/senml.xhtml).
+ * Two `Units` values have been added to this list:
+  * `TBD` - *To Be Defined*
+    * This is used when you cannot find the correct `Unit` symbol in the drop-menu list.
+    * You can communicate with IPSO WG - via [GitHub Issues]() - your suggestion of what `Unit` value should be used.  IPSO WG will decide if a new value will be sent to [SenML](https://www.iana.org/assignments/senml/senml.xhtml) IANA registry.
+
+  * `blank` 
+    * This value can be used when no `Unit` is necessary. 
 
 ## Resource Description
 
