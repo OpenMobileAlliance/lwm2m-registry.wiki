@@ -92,13 +92,13 @@ This page explains how to construct and register a LwM2M Object/Resource.
    * `Common`
      * It doesn't need to be register with [OMNA LwM2M Registry](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html).
      * Range: `0 - 2047`
-     * The Resource must be unique within the Object.
+     * The `ResourceID` must be unique within the Object.
    >Please ensure that the range is sort out in ascending order, e.g.: `0`, `1`, `2`, etc.
 
    * `Reusable`
      * Range: `2048 - 26240`.
      * It MUST be registered with [OMNA LwM2M Registry](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html).
-     * You can use the [LwM2M Editor](https://devtoolkit.openmobilealliance.org/OEditor/) for this registration.
+       * You can use the [LwM2M Editor](https://devtoolkit.openmobilealliance.org/OEditor/) for this registration.
  >Please note that Reusable Resources are selected by entry the number of the Reusable Resource in the Editor.
  >The tool populates, directly, the values for the Reusable Resource from the OMNA LwM2M Registry. 
  >According to the Technical Specifications. 
