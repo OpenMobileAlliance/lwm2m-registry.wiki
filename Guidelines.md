@@ -127,12 +127,12 @@ This page explains how to construct and register a LwM2M Object/Resource.
 
 ## `Resource Mandatory`
 
-## Resource Type
+## `Resource Type`
 
-## Resource Range or Enumeration
+## `Resource Range or Enumeration`
  * Ranges are expressed with two dots, e.g.: '0..250'.
 
-## Resource Units
+## `Resource Units`
  * The `Units` defined in OMA LwM2M Objects are defined by [SenML - Sensor Measurement Lists](https://www.iana.org/assignments/senml/senml.xhtml).
  * Two `Units` values have been added to this list:
   * `TBD` - *To Be Defined*
@@ -142,7 +142,7 @@ This page explains how to construct and register a LwM2M Object/Resource.
   * `blank` 
     * This value can be used when no `Unit` is necessary. 
 
-## Resource Description
+## `Resource Description`
 
 
 
