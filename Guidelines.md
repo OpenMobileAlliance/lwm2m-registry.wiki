@@ -5,10 +5,10 @@ This page explains how to construct and register a LwM2M Object/Resource.
 ## `Name`
  * Name of the Object.
  * For details see `Name` below.
- * The `Name` value is duplicated in the title of the tool and in the definition of the Object.
+ * The `Name` value is duplicated in the title of the tool and in the definition of the Object. In any case there is one single `Name` value.
 
 ## `Description`
- * Make it precisely and short.
+ * Make it precise and short.
  * This value is used to populate the description field in the [OMNA LwM2M Registry](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html). 
  * The length of the description is limited to 134 characters.
 
@@ -23,7 +23,8 @@ This page explains how to construct and register a LwM2M Object/Resource.
  * `Name` of the Object.
  * This is the value that will appear inside of the Object file.
  * If the `Name` has more than one word then, the beginning of each word should be capitalized. 
- * Be aware that **IPSO Working Group**, pay special attention to the meaning of the name. Sometimes the names should be specific other times should be more general. The best is to check with the group in case of doubt.
+ * Be aware that **IPSO Working Group**, pay special attention to the meaning of the name. Sometimes the names should be specific other times should be more general. 
+>In case of doubt please check with the **IPSO Working Group** via [GitHub Issues](https://github.com/OpenMobileAlliance/lwm2m-registry/issues).
 
 ### `ObjectID`
  * `Range 0 - 1023`
