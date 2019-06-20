@@ -149,10 +149,11 @@ This page explains how to construct and register a LwM2M Object/Resource.
      * This value can be used when no `Unit` is necessary. 
 
  >Please, send your `Unit` suggestion to the **IPSO WG** via [GitHub Issues](https://github.com/OpenMobileAlliance/lwm2m-registry/issues).  
+ >**IPSO WG** will evaluate if a new `Unit` value will be sent to [SenML](https://www.iana.org/assignments/senml/senml.xhtml) **IANA** for registration.
 
- >**IPSO WG** will decide if a new value will be sent for registration to [SenML](https://www.iana.org/assignments/senml/senml.xhtml) IANA registry.
 ## `Resource Description`
-
+ * Be precise and short.
+ >Note: Reusable Resources `Description` should not be altered.
 
 
 
