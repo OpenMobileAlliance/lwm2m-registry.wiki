@@ -5,7 +5,7 @@ This page explains how to construct and register a LwM2M Object/Resource.
 ## `Name`
  * Name of the Object.
  * For details see `Name` below.
- * The `Name` value is duplicated in the title of the tool and in the definition of the Object. In any case there is one single `Name` value.
+ * The `Name` value is duplicated in the title of the tool and in the definition of the Object. In any case, there is one single `Name` value.
 
 ## `Description`
  * Make it precise and short.
@@ -40,7 +40,7 @@ This page explains how to construct and register a LwM2M Object/Resource.
  >Note:
  >`Object ID` is formally allocated by OMA staff. 
  >
- >If you would like to reserved an ID please get in contact via
+ >If you would like to reserve an ID please get in contact via
  >[GitHub Issues](https://github.com/OpenMobileAlliance/lwm2m-registry/issues) or via email: helpdesk@omaorg.org.
 
 ### `ObjectVersion`
@@ -88,12 +88,12 @@ This page explains how to construct and register a LwM2M Object/Resource.
   * `Move` (only available under Resources Definitions)
 
 ## `Resource ID`
- * There are two type of Resources ID's:
+ * There are two types of Resources ID's:
    * `Common`
-     * It doesn't need to be register with [OMNA LwM2M Registry](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html).
+     * It doesn't need to be registered with [OMNA LwM2M Registry](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html).
      * Range: `0 - 2047`
      * The `ResourceID` must be unique within the Object.
-   >Please ensure that the range is sort out in ascending order, e.g.: `0`, `1`, `2`, etc.
+   >Please ensure that the range is sorted out in ascending order, e.g.: `0`, `1`, `2`, etc.
 
    * `Reusable`
      * Range: `2048 - 26240`.
@@ -143,7 +143,7 @@ This page explains how to construct and register a LwM2M Object/Resource.
  * The `Units` defined in OMA LwM2M Objects are defined by [SenML - Sensor Measurement Lists](https://www.iana.org/assignments/senml/senml.xhtml).
  * In addition to [SenML](https://www.iana.org/assignments/senml/senml.xhtml `Units` two extra values have been added to this list:
    * `TBD` - *To Be Defined*
-     * This value is used when none of the `Unit` symbol in the drop-menu list are suitable.
+     * This value is used when none of the `Unit` symbols in the drop-menu list are suitable.
        * This value will trigger the **IPSO WG** to identify a suitable `Units`.
    * `blank` 
      * This value can be used when no `Unit` is necessary. 
