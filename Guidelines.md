@@ -38,10 +38,10 @@ This page explains how to construct and register a LwM2M Object/Resource.
    * Dedicated to **private companies** or **individuals**.
 
  * `Range 26241 - 32768`
-   * Dedicated to **Objects Produced by Vendors to re-use**.
+   * Dedicated to Objects Produced by **Vendors** to re-use.
 
  * `Range 32769 - 42768`
-   * Dedicated to **Block of objects reserved by vendors (Max 50). Private range, Objects will not be published**.
+   * Dedicated to Block of objects reserved by **Vendors** (Max 50). Private range, Objects will not be published.
 
  >Note:
  >`Object ID` is formally allocated by OMA staff. 
