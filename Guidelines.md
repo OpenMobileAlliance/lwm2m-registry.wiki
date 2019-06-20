@@ -35,7 +35,7 @@ This page explains how to construct and register a LwM2M Object/Resource.
    * Dedicated to 3rd party **Standards Organizations** or **Alliances**.
 
  * `Range 10241 - 26240`
-   * Dedicated to private companies or individuals.
+   * Dedicated to **private companies** or **individuals**.
 
  >Note:
  >`Object ID` is formally allocated by OMA staff. 
