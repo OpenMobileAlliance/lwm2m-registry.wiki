@@ -56,9 +56,9 @@ This page explains how to construct and register a LwM2M Object/Resource.
 ### `Object URN`
  * The composition of this element is: ```urn:oma:lwm2m:<oma|ext|x>:<ObjectID>:<version>```
    * The category: 
-     * `oma`, 
-     * `ext`, 
-     * `x` 
+     * `oma`, Objects Produced by OMA. Only OMA can use this range 
+     * `ext`, Objects registered by 3rd party standards organisations or alliances
+     * `x` Objects registered by 3rd party standards organisations or alliances
 
      indicates different ranges and stakeholders as described in `Object ID`
 
