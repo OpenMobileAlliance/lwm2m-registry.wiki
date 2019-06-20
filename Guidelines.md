@@ -12,7 +12,7 @@ This page explains how to construct and register a LwM2M Object/Resource.
  * This value is used to populate the description field in the [OMNA LwM2M Registry](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html). 
  * The length of the description is limited to 134 characters.
 
-## `Object Definition`
+## Object Definition
 
 ###  Editing Operations
 * These are operations related to the [LwM2M Editor](https://devtoolkit.openmobilealliance.org/OEditor/):
@@ -26,7 +26,7 @@ This page explains how to construct and register a LwM2M Object/Resource.
  * Be aware that **IPSO Working Group**, pay special attention to the meaning of the name. Sometimes the names should be specific other times should be more general. 
 >In case of doubt please check with the **IPSO Working Group** via [GitHub Issues](https://github.com/OpenMobileAlliance/lwm2m-registry/issues).
 
-### `ObjectID`
+### `Object ID`
  * `Range 0 - 1023`
    * Reserved for Objects defined by **OMA Working Groups**.
 
