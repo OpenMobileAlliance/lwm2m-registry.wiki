@@ -88,6 +88,8 @@ This page explains how to construct and register a LwM2M Object/Resource.
  * These are operations related to the [LwM2M Editor](https://devtoolkit.openmobilealliance.org/OEditor/):
   * `Edit`
   * `Save`
+  * `Cancel`
+  * `Delete`
   * `Move` (only available under Resources Definitions)
 
 ## `Resource ID`
