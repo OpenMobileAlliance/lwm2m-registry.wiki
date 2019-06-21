@@ -14,7 +14,7 @@ This page explains how to construct and register a LwM2M Object/Resource.
 
 ## Object Definition
 
-###  Editing Operations
+###  Operations
 * These are operations related to the [LwM2M Editor](https://devtoolkit.openmobilealliance.org/OEditor/):
   * `Edit`
   * `Save`
