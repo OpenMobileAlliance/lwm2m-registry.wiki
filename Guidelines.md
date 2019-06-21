@@ -20,8 +20,7 @@ This page explains how to construct and register a LwM2M Object/Resource.
   * `Save`
 
 ### `Name`
- * `Name` of the Object.
- * This is the value that will appear inside of the Object file.
+ * `Name` of the Object, is the value that will appear inside the Object file.
  * If the `Name` has more than one word then, the beginning of each word should be capitalized. 
  * **NOTE:** The **IPSO Working Group**, pay special attention to the meaning of the name. The names should be very specific rather than general. 
 >To request support and direction, please contact the **IPSO Working Group** via [GitHub Issues](https://github.com/OpenMobileAlliance/lwm2m-registry/issues).
