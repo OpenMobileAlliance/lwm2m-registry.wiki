@@ -4,13 +4,13 @@ This page explains how to construct and register a LwM2M Object/Resource.
 
 ## `Name`
  * Name of the Object.
- * For details see `Name` below.
- * The `Name` value is duplicated in the title of the tool and in the definition of the Object. In any case, there is one single `Name` value.
+   * For details see ['Name'](https://github.com/OpenMobileAlliance/lwm2m-registry/wiki/Guidelines#name-1) below.
+ * The `Name` value is duplicated in the title of the tool and in the definition of the Object. There is only one single `Name` value.
 
 ## `Description`
  * Make it precise and short.
  * This value is used to populate the description field in the [OMNA LwM2M Registry](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html). 
- * The length of the description is limited to 134 characters.
+ * The length of the description is limited to **134** characters.
 
 ## Object Definition
 
@@ -23,8 +23,8 @@ This page explains how to construct and register a LwM2M Object/Resource.
  * `Name` of the Object.
  * This is the value that will appear inside of the Object file.
  * If the `Name` has more than one word then, the beginning of each word should be capitalized. 
- * Be aware that **IPSO Working Group**, pay special attention to the meaning of the name. Sometimes the names should be specific other times should be more general. 
->In case of doubt please check with the **IPSO Working Group** via [GitHub Issues](https://github.com/OpenMobileAlliance/lwm2m-registry/issues).
+ * **NOTE:** The **IPSO Working Group**, pay special attention to the meaning of the name. The names should be very specific rather than general. 
+>To request support and direction, please contact the **IPSO Working Group** via [GitHub Issues](https://github.com/OpenMobileAlliance/lwm2m-registry/issues).
 
 ### `Object ID`
  * `oma Range 0 - 1023`
@@ -43,7 +43,7 @@ This page explains how to construct and register a LwM2M Object/Resource.
  * `x Range 32769 - 42768`
    * Dedicated to Block of objects reserved by **Vendors** (Max 50). Private range, Objects will not be published.
 
- >Note:
+ >**Note:**
  >`Object ID` is formally allocated by OMA staff. 
  >
  >If you would like to reserve an ID please get in contact via
@@ -51,17 +51,17 @@ This page explains how to construct and register a LwM2M Object/Resource.
 
 ### `ObjectVersion`
  * This is related to the version of the Object.
- >Please ensure that the version is aligned with the definition of the `URN`. (See below).
+ >Please ensure that the version is aligned with the definition of the ['URN'](https://github.com/OpenMobileAlliance/lwm2m-registry/wiki/Guidelines#object-urn).
 
 ### `LWM2MVersion`
  * The value of this element indicates the version of the **LwM2M protocol**.
  >Please ensure that this value matches the schema defined in the attribute, e.g.: ```xsi:noNamespaceSchemaLocation="http://.../LWM2M-v1_1"```.
  >
- >OMA may introduce new schemas, e.g.: ```LWM2M.xsd```, ```LWM2M-v1_1.xsd```, in the future.
+ >**NOTE:** OMA may introduce new schemas, e.g.: ```LWM2M.xsd```, ```LWM2M-v1_1.xsd```, in the future.
 
 ### `Object URN`
  * The composition of this element is: ```urn:oma:lwm2m:<oma|ext|x>:<ObjectID>:<version>```
-   * The category: indicates different ranges and stakeholders as described in `Object ID`
+   * The category: indicates different ranges and stakeholders as described in the `Object ID`.
 
      * `oma`- Objects Produced by OMA. Only OMA can use this element 
         * e.g urn:oma:lwm2m:**oma**:`<ObjectID>:<version>`
@@ -71,21 +71,17 @@ This page explains how to construct and register a LwM2M Object/Resource.
         * e.g urn:oma:lwm2m:**x**:`<ObjectID>:<version>`
 
  * `version` indicates the `ObjectVersion`:
-   * for `1.0` it can be omitted,e.g.: `urn:oma:lwm2m:x:10241`
-   * for any other version, e.g.`1.1` it must be included: `urn:oma:lwm2m:x:10241:1.1`
+   * for `1.0` is omitted from the urn,e.g.: `urn:oma:lwm2m:x:10241`
+   * for version increments the urn is updated, e.g.`1.1` **must** be included: `urn:oma:lwm2m:x:10241:1.1`
  
 ### `Instances`
  * Two possible values:
-  * `multiple`
-   * It means that it is possible to have more than one instantiation of the Object.
-
-  * `single`
-   * There is only one instantiation of the Object.
+    * `multiple` - Indicates that it is possible to have more than one instantiation of the Object.
+    * `single` - Indicates that is only one instantiation of the Object.
 
 ### `Mandatory`
- * `Optional` 
-  * It is the default value. 
- * `Mandatory` value is restricted to some Objects defined by **OMA DMSE Working Group**.
+ * `Optional` - It is the default value. 
+ * `Mandatory` - Value is restricted to some Objects defined by **OMA DMSE Working Group**.
 
 # Resource Definition
 
@@ -105,7 +101,7 @@ This page explains how to construct and register a LwM2M Object/Resource.
 
    * `Reusable`
      * Range: `2048 - 26240`.
-     * It MUST be registered with [OMNA LwM2M Registry](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html).
+     * It **MUST** be registered with [OMNA LwM2M Registry](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html).
        * You can use the [LwM2M Editor](https://devtoolkit.openmobilealliance.org/OEditor/) for this registration.
  >Please note that Reusable Resources are selected by entry the number of the Reusable Resource in the Editor.
  >The tool populates, directly, the values for the Reusable Resource from the OMNA LwM2M Registry. 
@@ -145,14 +141,14 @@ This page explains how to construct and register a LwM2M Object/Resource.
   * The [LwM2M Technical Specifications](http://www.openmobilealliance.org/release/LightweightM2M/) define several  `Type`'s.
 
 ## `Resource Range or Enumeration`
- * Ranges are expressed with two dots, e.g.: '0..250'.
+ * Ranges are expressed with **two** dots, e.g.: '0..250'.
 
 ## `Resource Units`
  * The `Units` defined in OMA LwM2M Objects are defined by [SenML - Sensor Measurement Lists](https://www.iana.org/assignments/senml/senml.xhtml).
  * In addition to [SenML](https://www.iana.org/assignments/senml/senml.xhtml `Units` two extra values have been added to this list:
    * `TBD` - *To Be Defined*
      * This value is used when none of the `Unit` symbols in the drop-menu list are suitable.
-       * This value will trigger the **IPSO WG** to identify a suitable `Units`.
+       * This value will trigger the **IPSO WG** to define a suitable `Unit`.
    * `blank` 
      * This value can be used when no `Unit` is necessary. 
 
