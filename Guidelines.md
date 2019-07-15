@@ -1,5 +1,6 @@
 This page explains how to construct and register a LwM2M Object/Resource.
-A more detailed explanation can be found in this document: [Guidelines for the Creation and Registration of LwM2M Objects & Resources](http://www.openmobilealliance.org/documents/whitepapers/OMA-ORG-Guidelines_Creation_Registration_LwM2M_Objects_Resources-V1_0_1-20190115-A.pdf)
+
+>A more detailed explanation can be found in this document: [Guidelines for the Creation and Registration of LwM2M Objects & Resources](http://www.openmobilealliance.org/documents/whitepapers/OMA-ORG-Guidelines_Creation_Registration_LwM2M_Objects_Resources-V1_0_1-20190115-A.pdf)
 
 # LwM2M Objects
 
