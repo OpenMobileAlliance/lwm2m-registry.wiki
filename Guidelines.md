@@ -1,6 +1,7 @@
-This page explains how to construct and register a LwM2M Object/Resource.
+This page gives guidance on how to define new LwM2M Objects and/or Resources.
 
 >A more detailed explanation can be found in this document: [Guidelines for the Creation and Registration of LwM2M Objects & Resources](http://www.openmobilealliance.org/documents/whitepapers/OMA-ORG-Guidelines_Creation_Registration_LwM2M_Objects_Resources-V1_0_1-20190115-A.pdf)
+
 
 # LwM2M Objects
 
@@ -10,7 +11,7 @@ This page explains how to construct and register a LwM2M Object/Resource.
  * The `Name` value is duplicated in the title of the tool and in the definition of the Object. There is only one single `Name` value.
 
 ## `Description`
- * Make it precise and short.
+ * The object description element should contain a precise and short definition of the purpose of the object. 
  * This value is used to populate the description field in the [OMNA LwM2M Registry](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html). 
  * The length of the description is limited to **134** characters.
 
@@ -23,7 +24,7 @@ This page explains how to construct and register a LwM2M Object/Resource.
 
 ### `Name`
  * `Name` of the Object, is the value that will appear inside the Object file.
- * If the `Name` has more than one word then, the beginning of each word should be capitalized. 
+ * If the `Name` has more than one word, first letter of each word should be capitalized. 
  * **NOTE:** The **IPSO Working Group**, pay special attention to the meaning of the name. The names should be very specific rather than general. 
 >To request support and direction, please contact the **IPSO Working Group** via [GitHub Issues](https://github.com/OpenMobileAlliance/lwm2m-registry/issues).
 
@@ -144,7 +145,9 @@ This page explains how to construct and register a LwM2M Object/Resource.
   * The [LwM2M Technical Specifications](http://www.openmobilealliance.org/release/LightweightM2M/) define several  `Type`'s.
 
 ## `Resource Range or Enumeration`
- * Ranges are expressed with **two** dots, e.g.: '0..250'.
+ * Machine-readable definition of valid values for the resource. 
+ * Ranges of values are expressed with **two** dots, e.g.: '0..250'. List of valid values can be given as comma separated list. See [Appendix D of LwM2M TS 1.1.1](http://www.openmobilealliance.org/release/LightweightM2M/V1_1_1-20190617-A/OMA-TS-LightweightM2M_Core-V1_1_1-20190617-A.pdf) for details. 
+* Explanation of values (if not obvious from the context) should be given in the resource description. 
 
 ## `Resource Units`
  * The `Units` defined in OMA LwM2M Objects are defined by [SenML - Sensor Measurement Lists](https://www.iana.org/assignments/senml/senml.xhtml).
@@ -156,16 +159,8 @@ This page explains how to construct and register a LwM2M Object/Resource.
      * This value can be used when no `Unit` is necessary. 
 
  >Please, send your `Unit` suggestion to the **IPSO WG** via [GitHub Issues](https://github.com/OpenMobileAlliance/lwm2m-registry/issues).  
- >**IPSO WG** will evaluate if a new `Unit` value will be sent to [SenML](https://www.iana.org/assignments/senml/senml.xhtml) **IANA** for registration.
+ >**IPSO WG** will evaluate if a new `Unit` value will be sent to [IANA](https://www.iana.org/assignments/senml/senml.xhtml) for registration.
 
 ## `Resource Description`
  * Be precise and short.
- >Note: Reusable Resources `Description` should not be altered.
-
-
-
-
-
-
-
-
+ >Note: Reusable Resources `Description` is fixed during initial definition and must not be changed when used in new objects. If context-specific description of a resource is needed, the object description can be used for this purpose.
