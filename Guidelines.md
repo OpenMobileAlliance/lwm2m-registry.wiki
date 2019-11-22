@@ -5,6 +5,13 @@ This page gives guidance on how to define new LwM2M Objects and/or Resources.
 
 # LwM2M Objects
 
+## `Object License`
+ * Software license inside of the Object.
+   * Each Object in the OMNA LwM2M Registry MUST have a license. Currently, the tool provides only three different type of licenses:
+     * `BSD-3 Clause license`. This is the only license that is accepted by One Data Model Registry, (ODM). ODM has created a language that can represent any object/model defined by Standards Development Organizations. For more information see [One Data Model](https://github.com/one-data-model).
+     * `OMA BSD-3 license`. To be used by OMA Working Groups only.
+     * `Your own license`. Please note that licenses that are not popular, e.g. (MIT, Apache, etc) are strongly discouraged; your Object won't be registered with One Data Model and more than probably won't be used by other members of the community.
+
 ## `Name`
  * Name of the Object.
    * For details see ['Name'](https://github.com/OpenMobileAlliance/lwm2m-registry/wiki/Guidelines#name-1) below.
