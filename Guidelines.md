@@ -168,6 +168,14 @@ This page gives guidance on how to define new LwM2M Objects and/or Resources.
  >Please, send your `Unit` suggestion to the **IPSO WG** via [GitHub Issues](https://github.com/OpenMobileAlliance/lwm2m-registry/issues).  
  >**IPSO WG** will evaluate if a new `Unit` value will be sent to [IANA](https://www.iana.org/assignments/senml/senml.xhtml) for registration.
 
+The following guidelines should be followed to maximize interoperability across uses of the units:
+* Existing unit identifiers, when available, MUST be used (there must be only one unit identifier for each unit)
+* When selecting a unit, the non-scaled SI units SHOULD be preferred over scaled units (e.g., "m/s" instead of "km/h" for speed)
+  * certain scaled units (e.g., "km/h" and "kWh") are being registered to enable use of units for legacy models and in scenarios where scaled units is the industry norm; however number of registered scaled units should be minimal
+* There needs to be a compelling use case for registering new units; a reference to the use of the new unit in standards specifications is recommended
+  * units that are specific to a single use case or user should not be registered; for such use the unit field can be left empty and semantics of the value can be explained in the description of the resource.  
+
+
 ## `Resource Description`
  * Be precise and short.
  >Note: Reusable Resources `Description` is fixed during initial definition and must not be changed when used in new objects. If context-specific description of a resource is needed, the object description can be used for this purpose.
