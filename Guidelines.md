@@ -103,7 +103,7 @@ This page gives guidance on how to define new LwM2M Objects and/or Resources.
   * `Move` (only available under Resources Definitions)
 
 ## `Resource ID`
- * There are two types of Resources ID's:
+ * There are three types of Resources ID's:
    * `Common`
      * It doesn't need to be registered with [OMNA LwM2M Registry](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html).
      * Range: `0 - 2047`
@@ -114,19 +114,25 @@ This page gives guidance on how to define new LwM2M Objects and/or Resources.
      * Range: `2048 - 26240`.
      * It **MUST** be registered with [OMNA LwM2M Registry](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html).
        * You can use the [LwM2M Editor](https://devtoolkit.openmobilealliance.org/OEditor/) for this registration.
- >Please note that Reusable Resources are selected by entry the number of the Reusable Resource in the Editor.
- >The tool populates, directly, the values for the Reusable Resource from the OMNA LwM2M Registry. 
- >According to the Technical Specifications. 
- >The following elements in a Reusable Resource cannot be modified:
- >  - `Name`, 
- >  - `ResourceID`,
- >  - `Operations`,
- >  - `Type`,
- >  - `Range or Enumeration`,
- >  - `Units`, and
- >  - `Description`
- >
- >If you need to customize the Reusable Resource `Description`, then use `Edit Additional Definition` button at the end of the table.
+    >Please note that Reusable Resources are selected by entry the number of the Reusable Resource in the Editor.
+    >The tool populates, directly, the values for the Reusable Resource from the OMNA LwM2M Registry. 
+    >According to the Technical Specifications. 
+    >The following elements in a Reusable Resource cannot be modified:
+    >  - `Name`, 
+    >  - `ResourceID`,
+    >  - `Operations`,
+    >  - `Type`,
+    >  - `Range or Enumeration`,
+    >  - `Units`, and
+    >  - `Description`
+    >
+    >If you need to customize the Reusable Resource `Description`, then use `Edit Additional Definition` button at the end of the table.
+
+   * `Private`
+     * It doesn't need to be registered with [OMNA LwM2M Registry](http://www.openmobilealliance.org/wp/OMNA/LwM2M/LwM2MRegistry.html).
+     * Range: `26241 - 32768`.
+     * It is open to re-use.
+
 
 ## `Resource Name`
  * If the Resource is composed by more than one name, then please capitalize and separate each word.
