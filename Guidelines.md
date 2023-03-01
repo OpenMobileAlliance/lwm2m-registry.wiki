@@ -35,7 +35,7 @@ This page gives guidance on how to define new LwM2M Objects and/or Resources.
  * **NOTE:** The **IPSO Working Group**, pay special attention to the meaning of the name. The names should be very specific rather than general. 
 >To request support and direction, please contact the **IPSO Working Group** via [GitHub Issues](https://github.com/OpenMobileAlliance/lwm2m-registry/issues).
 
-### `Object ID`
+### [Object ID] (https://technical.openmobilealliance.org/OMNA/LwM2M/LwM2MRegistry.html)
  * `oma Range 0 - 1023`
    * Reserved for Objects defined by **OMA Working Groups**.
 
