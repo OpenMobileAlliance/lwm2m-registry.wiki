@@ -36,22 +36,7 @@ This page gives guidance on how to define new LwM2M Objects and/or Resources.
 >To request support and direction, please contact the **IPSO Working Group** via [GitHub Issues](https://github.com/OpenMobileAlliance/lwm2m-registry/issues).
 
 ### [Object ID](https://technical.openmobilealliance.org/OMNA/LwM2M/LwM2MRegistry.html)
- * `oma Range 0 - 1023`
-   * Reserved for Objects defined by **OMA Working Groups**.
-
- #### Available to the public:
- * ` ext Range 2048 - 10240`
-   * Dedicated to 3rd party **Standards Organizations** or **Alliances**.
-
- * `x Range 10241 - 26240`
-   * Dedicated to **private companies** or **individuals**.
-
- * `x Range 26241 - 32768`
-   * Dedicated to Objects Produced by **Vendors** to re-use.
-
- * `x Range 32769 - 42768`
-   * Dedicated to Block of objects reserved by **Vendors** (Max 50). Private range, Objects will not be published.
-
+ 
  >**Note:**
  >`Object ID` is formally allocated by OMA staff. 
  >
